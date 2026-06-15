@@ -1,0 +1,9 @@
+{
+  "name": "Codex Remote",
+  "short_name": "Codex",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f7fa",
+  "theme_color": "#f5f7fa",
+  "icons": []
+}

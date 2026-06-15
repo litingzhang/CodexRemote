@@ -1,0 +1,11 @@
+{
+  "host": "0.0.0.0",
+  "port": 8765,
+  "token": "change-this-token",
+  "codex_bin": "codex",
+  "max_file_bytes": 1048576,
+  "max_task_output_bytes": 200000,
+  "projects": {
+    "main": "/srv/code/your-project"
+  }
+}
